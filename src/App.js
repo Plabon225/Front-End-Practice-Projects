@@ -1,25 +1,36 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import CounterPage from "./pages/counterPage";
+import TodoPage from "./pages/todoPage";
+import QrPage from "./pages/QrPage";
+import Layout from "./assets/Layout/layout";
+import MideaPlayer from "./components/Midea/MideaPlayer";
+import MideaPage from "./pages/mideaPage";
+import PaginationPage from "./pages/PaginationPage";
+import RechartsPage from "./pages/RechartsPage";
+import WebCamPage from "./pages/webCamPage";
+import ImgToPdf from "./pages/imgToPdf";
+import ExcelReaderPage from "./pages/excelReaderPage";
+import ImageCompressor from "./pages/imageCompressor";
+import CodeEditorPage from "./pages/CodeEditorPage";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+const App = () => {
+    return (
+        <div>
+            <Layout>
+                {/*<CounterPage/>*/}
+                {/*<TodoPage/>*/}
+                {/*<QrPage/>*/}
+                {/*<MideaPage/>*/}
+                {/*<PaginationPage/>*/}
+                {/*<RechartsPage/>*/}
+                {/*<WebCamPage/>*/}
+                <ImgToPdf/>
+                <ExcelReaderPage/>
+                <ImageCompressor/>
+                <CodeEditorPage/>
+            </Layout>
+        </div>
+    );
+};
 
 export default App;

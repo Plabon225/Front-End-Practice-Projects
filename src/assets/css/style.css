@@ -1,0 +1,83 @@
+body{
+    background: #a6b5cc;
+    height: 100%;
+    box-shadow: #2123261a 0px 0px 10px;
+}
+
+.nav-logo{
+    padding: 0px !important;
+    height: 40px !important;
+}
+
+.app {
+    text-align: center;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+.image-compressor {
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #c1d6cc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #c1d6cc;
+}
+
+.upload-section {
+    margin-bottom: 20px;
+}
+.upload-section input{
+    padding: 10px;
+    font-size: 16px;
+}
+
+.preview-section {
+    margin-top: 20px;
+}
+
+.preview-img {
+    max-width: 400px;
+    height: auto;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.compress-button{
+    padding:  10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.compress-button:hover {
+    background-color: #45a049;
+}
+
+.compress-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.download-button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #008CBA;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.download-button:hover {
+    background-color: #007bb5;
+}
+
