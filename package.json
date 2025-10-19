@@ -5,6 +5,7 @@
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
     "@reduxjs/toolkit": "^2.9.0",
+    "@uiw/react-json-view": "^2.0.0-alpha.39",
     "axios": "^1.12.2",
     "browser-image-compression": "^2.0.2",
     "jspdf": "^3.0.3",
@@ -20,6 +21,7 @@
     "react-webcam": "^7.2.0",
     "recharts": "^3.2.1",
     "sweetalert2": "^11.23.0",
+    "swr": "^2.3.6",
     "web-vitals": "^2.1.4",
     "xlsx": "^0.18.5"
   },

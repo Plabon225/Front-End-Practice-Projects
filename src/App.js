@@ -12,6 +12,9 @@ import ImgToPdf from "./pages/imgToPdf";
 import ExcelReaderPage from "./pages/excelReaderPage";
 import ImageCompressor from "./pages/imageCompressor";
 import CodeEditorPage from "./pages/CodeEditorPage";
+import ApiTesterPage from "./pages/ApiTesterPage";
+import SwrFetchingPage from "./pages/swrFetchingPage";
+import ImageToBase64 from "./pages/imageToBase64";
 
 const App = () => {
     return (
@@ -24,10 +27,13 @@ const App = () => {
                 {/*<PaginationPage/>*/}
                 {/*<RechartsPage/>*/}
                 {/*<WebCamPage/>*/}
-                <ImgToPdf/>
-                <ExcelReaderPage/>
-                <ImageCompressor/>
-                <CodeEditorPage/>
+                {/*<ImgToPdf/>*/}
+                {/*<ExcelReaderPage/>*/}
+                {/*<ImageCompressor/>*/}
+                {/*<CodeEditorPage/>*/}
+                {/*<ApiTesterPage/>*/}
+                {/*<SwrFetchingPage/>*/}
+                <ImageToBase64/>
             </Layout>
         </div>
     );
